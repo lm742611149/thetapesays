@@ -1,13 +1,13 @@
 {
-	"updated": 1796177667631,
+	"updated": 1796281588065,
 	"upcoming": [
 		{
-			"at": "2026-12-12T07:38:41.000Z",
+			"at": "2026-12-11T22:46:52.000Z",
 			"precision": "day",
 			"what": "Difficulty retarget",
-			"why": "Estimated -13.8%, which moves every miner's shutdown price by the same amount in the opposite direction.",
+			"why": "Estimated -11.5%, which moves every miner's shutdown price by the same amount in the opposite direction.",
 			"derived": "retarget",
-			"when": "in 10 days"
+			"when": "in 8 days"
 		},
 		{
 			"at": "2026-12-25T08:00:00.000Z",
@@ -18,10 +18,10 @@
 			"when": "Dec 25"
 		},
 		{
-			"at": "2028-04-12T05:54:24.061Z",
+			"at": "2028-04-12T04:56:24.931Z",
 			"precision": "month",
 			"what": "Fourth halving, block 1,050,000",
-			"why": "Subsidy drops to 1.5625 BTC. 71,590 blocks out, dated off ten minutes a block — the real date moves with hashrate.",
+			"why": "Subsidy drops to 1.5625 BTC. 71,411 blocks out, dated off ten minutes a block — the real date moves with hashrate.",
 			"derived": "halving",
 			"when": "April 2028"
 		}
