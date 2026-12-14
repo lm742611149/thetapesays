@@ -1,13 +1,13 @@
 {
-	"updated": 1797168047343,
+	"updated": 1797234533104,
 	"upcoming": [
 		{
-			"at": "2026-12-24T08:11:53.000Z",
+			"at": "2026-12-24T17:28:40.000Z",
 			"precision": "day",
 			"what": "Difficulty retarget",
-			"why": "Estimated +25.3%, which moves every miner's shutdown price by the same amount in the opposite direction.",
+			"why": "Estimated +21.5%, which moves every miner's shutdown price by the same amount in the opposite direction.",
 			"derived": "retarget",
-			"when": "in 11 days"
+			"when": "in 10 days"
 		},
 		{
 			"at": "2026-12-25T08:00:00.000Z",
@@ -15,13 +15,13 @@
 			"what": "Quarterly options expiry",
 			"why": "Deribit settles the quarterlies 08:00 UTC on the last Friday. This is where the open interest sits, so it is the one date that reliably concentrates flow.",
 			"derived": "expiry",
-			"when": "in 12 days"
+			"when": "in 11 days"
 		},
 		{
-			"at": "2028-04-12T18:30:44.121Z",
+			"at": "2028-04-12T17:18:51.146Z",
 			"precision": "month",
 			"what": "Fourth halving, block 1,050,000",
-			"why": "Subsidy drops to 1.5625 BTC. 70,015 blocks out, dated off ten minutes a block — the real date moves with hashrate.",
+			"why": "Subsidy drops to 1.5625 BTC. 69,897 blocks out, dated off ten minutes a block — the real date moves with hashrate.",
 			"derived": "halving",
 			"when": "April 2028"
 		}
